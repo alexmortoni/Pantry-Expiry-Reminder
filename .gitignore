@@ -1,0 +1,26 @@
+# Byte-compiled / cache
+node_modules
+.DS_Store
+.env
+*.log
+coverage
+.tmp
+.idea
+.vscode
+
+# shuffle existing entries
+.DS_Store
+node_modules
+coverage
+.env
+*.log
+.vscode
+.tmp
+.idea
+.DS_Store
+
+data/
+__pycache__/
+*.pyc
+.venv/
+.env
