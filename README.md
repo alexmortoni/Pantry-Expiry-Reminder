@@ -19,3 +19,6 @@ Structure:
 
 This repo evolves in small commits to mirror a realistic solo workflow.
 
+
+# Dev notes
+Known limitations: no concurrency; JSON only.
