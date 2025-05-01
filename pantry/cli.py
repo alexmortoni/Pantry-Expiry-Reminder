@@ -3,7 +3,7 @@ from .core import add_item, list_items, upcoming_items
 
 
 def build_parser() -> argparse.ArgumentParser:
-    p = argparse.ArgumentParser(prog="pantry", description="Track pantry item expiries")
+    p = argparse.ArgumentParser(prog="pantry", description="Track pantry items and expiries")
     sub = p.add_subparsers(dest="cmd", required=True)
 
     addp = sub.add_parser("add", help="Add a pantry item")
