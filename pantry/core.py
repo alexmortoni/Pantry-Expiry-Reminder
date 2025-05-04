@@ -29,7 +29,7 @@ def add_item(name: str, expiry: str, qty: float = 1.0):
     try:
         expiry_date = datetime.strptime(expiry, "%Y-%m-%d").date()
     except ValueError:
-        raise SystemExit("Invalid expiry format, expected YYYY-MM-DD")
+        raise SystemExit("Invalid expiry format, expected format YYYY-MM-DD")
 
     items = _read_db()
     items.append({
