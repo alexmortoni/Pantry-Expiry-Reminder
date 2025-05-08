@@ -10,7 +10,7 @@ Features (incremental):
 
 Quick start (conceptual):
 - `python -m pantry add "Milk" 2025-05-20 --qty 1`
-- `python -m pantry list --soon 14`
+- `python -m pantry list --soon 7`
 
 Structure:
 - `pantry/` – CLI and library code
