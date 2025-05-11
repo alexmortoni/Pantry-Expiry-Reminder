@@ -20,3 +20,4 @@ def test_upcoming():
     items = upcoming_items(400)
     assert any(it["name"] == "Milk" for it in items)
 
+# placeholder for small refactor (no-op)
