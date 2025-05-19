@@ -1,6 +1,6 @@
 Pantry Expiry Reminder
 
-A small, solo-style CLI to track pantry items and get reminded before they expire. Built as a weekend/evening tinkering project. No runtime guarantees; code is intended as a learning sandbox and a personal utility.
+A small, solo-style CLI to track pantry items and get reminded before they expire. Built as a weekend and evening tinkering project. No runtime guarantees; code is intended as a learning sandbox and a personal utility.
 
 Features (incremental):
 - Add pantry items with names, quantities, and expiry dates
